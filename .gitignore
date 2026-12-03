@@ -20,3 +20,5 @@ data/intelligence/
 data/cache/
 data/geocode-cache.json
 .superpowers/
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
